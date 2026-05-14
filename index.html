@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Verificação de Documento Acadêmico</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f3f5f7;
+      color: #1f2933;
+    }
+    .container {
+      max-width: 860px;
+      margin: 50px auto;
+      background: #ffffff;
+      padding: 42px;
+      border-radius: 14px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+      border-top: 8px solid #0f2f4f;
+    }
+    h1 {
+      color: #0f2f4f;
+      margin-bottom: 8px;
+      font-size: 30px;
+    }
+    .subtitle {
+      color: #667085;
+      margin-bottom: 30px;
+      font-size: 16px;
+    }
+    .section {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid #e5e7eb;
+    }
+    .info {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 10px;
+      margin: 10px 0;
+      font-size: 16px;
+    }
+    .label {
+      font-weight: bold;
+      color: #0f2f4f;
+    }
+    .notice {
+      background: #f8fafc;
+      border-left: 4px solid #0f2f4f;
+      padding: 16px;
+      margin-top: 24px;
+      line-height: 1.55;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 24px;
+      background: #0f2f4f;
+      color: #ffffff;
+      padding: 14px 22px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .footer {
+      margin-top: 36px;
+      font-size: 13px;
+      color: #667085;
+      text-align: center;
+    }
+    @media (max-width: 700px) {
+      .container {
+        margin: 18px;
+        padding: 26px;
+      }
+      .info {
+        grid-template-columns: 1fr;
+        gap: 2px;
+      }
+      h1 {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>Verificação de Documento Acadêmico</h1>
+    <p class="subtitle">Página para consulta digital de documento apresentado pelo titular.</p>
+
+    <div class="section">
+      <div class="info">
+        <div class="label">Titular:</div>
+        <div>Ricardo Jesus Bonano</div>
+      </div>
+      <div class="info">
+        <div class="label">Curso:</div>
+        <div>Bacharelado em Marketing</div>
+      </div>
+      <div class="info">
+        <div class="label">Instituição:</div>
+        <div>Centro Universitário FMU</div>
+      </div>
+      <div class="info">
+        <div class="label">Data informada:</div>
+        <div>15 de abril de 2016</div>
+      </div>
+      <div class="info">
+        <div class="label">Registro:</div>
+        <div>2026.000456 | Livro 30 | Folha 210</div>
+      </div>
+      <div class="info">
+        <div class="label">Código informado:</div>
+        <div>FMU-2026-0456-BR</div>
+      </div>
+    </div>
+
+    <div class="notice">
+      Este ambiente foi criado para disponibilização digital do documento acadêmico apresentado pelo titular.
+      A confirmação oficial de autenticidade, quando necessária, deve ser realizada diretamente junto à instituição emissora ou pelos canais oficiais aplicáveis.
+    </div>
+
+    <a class="btn" href="diploma_Ricardo_Bonano_FMU.pdf" target="_blank">Visualizar documento em PDF</a>
+
+    <div class="footer">
+      Página de consulta documental criada para fins de apresentação cadastral e profissional.
+    </div>
+  </main>
+</body>
+</html>
